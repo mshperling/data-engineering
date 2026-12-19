@@ -10,5 +10,6 @@
 | 05 · Kubernetes | [PDF](hw05/report.pdf) | [Образ и манифесты](hw05) · [Журналы](hw05/logs) |
 | 06 · Spark и Iceberg | [PDF](hw06/report.pdf) | [Код и снимки таблиц](hw06) · [Журнал](hw06/run.log) |
 | 07 · Kafka и Iceberg | [PDF](hw07/report.pdf) | [Сервисы и журналы](hw07) · [Ответы](hw07/answers.csv) |
+| 08 · Интерактивная обработка | [Jupyter](hw08/analysis.ipynb) | Разбор ответов, проверка гипотезы и экономия вызовов |
 
 Для работ 05 и 06 скачайте [исходный CSV](https://drive.google.com/file/d/1rLEu3N2isIBhAkK1EcSJ2482ouOPAots/view) и положите его под именем input/course.csv в папку соответствующей работы. Размер файла в экспериментах — 847 619 384 байта. Для сверки используются результаты [MapReduce](hw03/results/mapreduce).
