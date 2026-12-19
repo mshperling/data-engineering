@@ -1,0 +1,3 @@
+param([ValidateSet("select_batch","save")][string]$stage)
+$root=(Resolve-Path ../hw06).Path
+docker run --rm -u 0 -v "${root}/iceberg.jar:/opt/spark/jars/iceberg.jar:ro" -v "${root}/lake:/warehouse" -v "${PWD}:/job" apache/spark:3.5.5 /opt/spark/bin/spark-submit --master "local[4]" --driver-memory 4g --conf spark.sql.shuffle.partitions=8 --conf spark.sql.extensions=org.apache.iceberg.spark.extensions.IcebergSparkSessionExtensions --conf spark.sql.catalog.lake=org.apache.iceberg.spark.SparkCatalog --conf spark.sql.catalog.lake.type=hadoop --conf spark.sql.catalog.lake.warehouse=/warehouse "/job/$stage.py"

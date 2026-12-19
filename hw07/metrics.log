@@ -1,0 +1,11 @@
+2026-12-19T13:12:51.010520+00:00 start
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision        vacancies       0          13              150             137             rdkafka-8f16163b-a72c-4e47-a9ca-e6c4b1762573 /172.17.0.1     rdkafka2026-12-19T13:14:14.025483+00:00 kill
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision        vacancies       0          75              150             75              -               -               -2026-12-19T13:16:15.133812+00:00 restart
+2026-12-19T13:17:43.402187+00:00 finish
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision        vacancies       0          150             150             0               -               -               -
