@@ -1,0 +1,48 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "name": "tuned"
+  },
+  "spec": {
+    "backoffLimit": 0,
+    "template": {
+      "spec": {
+        "restartPolicy": "Never",
+        "containers": [
+          {
+            "name": "pairs",
+            "image": "de-pairs:v1",
+            "imagePullPolicy": "Never",
+            "resources": {
+              "requests": {
+                "cpu": "250m",
+                "memory": "4Mi"
+              },
+              "limits": {
+                "cpu": "2",
+                "memory": "16Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "input",
+                "mountPath": "/data",
+                "readOnly": true
+              }
+            ]
+          }
+        ],
+        "volumes": [
+          {
+            "name": "input",
+            "hostPath": {
+              "path": "/course",
+              "type": "Directory"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

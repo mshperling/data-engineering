@@ -1,0 +1,88 @@
+Bronze 229388 23
+Checks {'missing_key': 0, 'invalid_date': 0, 'reversed_range': 0, 'duplicate_skill': 0, 'lost_skills': 0}
++---------+------------+
+|partition|record_count|
++---------+------------+
+|{647}    |125         |
+|{648}    |110         |
+|{649}    |247         |
+|{650}    |408         |
+|{651}    |106         |
+|{652}    |178         |
+|{653}    |95          |
+|{654}    |253         |
+|{655}    |615         |
+|{656}    |400         |
++---------+------------+
+
+Silver 2537 604
+MATCH 1 605 10651
+Row(k=1, combo='go', n=1768, paid=439, median=250000.0)
+Row(k=1, combo='postgresql', n=919, paid=275, median=250000.0)
+Row(k=1, combo='docker', n=550, paid=184, median=250000.0)
+Row(k=1, combo='sql', n=417, paid=128, median=239750.0)
+Row(k=1, combo='git', n=400, paid=185, median=225000.0)
+Row(k=1, combo='kafka', n=392, paid=88, median=275000.0)
+Row(k=1, combo='linux', n=386, paid=99, median=250000.0)
+Row(k=1, combo='kubernetes', n=359, paid=65, median=270000.0)
+Row(k=1, combo='rabbitmq', n=295, paid=101, median=261000.0)
+Row(k=1, combo='redis', n=295, paid=96, median=250000.0)
+MATCH 2 6767 36299
+Row(k=2, combo='go | postgresql', n=876, paid=258, median=250000.0)
+Row(k=2, combo='docker | go', n=530, paid=176, median=250000.0)
+Row(k=2, combo='go | sql', n=399, paid=115, median=250000.0)
+Row(k=2, combo='go | kafka', n=384, paid=87, median=270000.0)
+Row(k=2, combo='go | linux', n=377, paid=92, median=250000.0)
+Row(k=2, combo='git | go', n=374, paid=165, median=225000.0)
+Row(k=2, combo='docker | postgresql', n=366, paid=124, median=272500.0)
+Row(k=2, combo='go | kubernetes', n=348, paid=60, median=263000.0)
+Row(k=2, combo='go | redis', n=285, paid=92, median=255500.0)
+Row(k=2, combo='go | rabbitmq', n=280, paid=92, median=275000.0)
+MATCH 3 34958 102229
+Row(k=3, combo='docker | go | postgresql', n=354, paid=121, median=275000.0)
+Row(k=3, combo='go | kafka | postgresql', n=269, paid=65, median=300000.0)
+Row(k=3, combo='git | go | postgresql', n=232, paid=116, median=239750.0)
+Row(k=3, combo='go | kubernetes | postgresql', n=213, paid=34, median=250000.0)
+Row(k=3, combo='go | postgresql | sql', n=206, paid=77, median=250000.0)
+Row(k=3, combo='docker | git | go', n=201, paid=102, median=250000.0)
+Row(k=3, combo='docker | go | kubernetes', n=191, paid=40, median=255500.0)
+Row(k=3, combo='go | postgresql | rabbitmq', n=189, paid=66, median=300000.0)
+Row(k=3, combo='go | postgresql | redis', n=185, paid=63, median=250000.0)
+Row(k=3, combo='go | linux | postgresql', n=155, paid=50, median=260000.0)
++-----------------------+-------------------+---------+
+|committed_at           |snapshot_id        |operation|
++-----------------------+-------------------+---------+
+|2026-12-19 12:52:49.288|3421802235541120171|append   |
+|2026-12-19 12:52:51.221|6657210563737624238|overwrite|
++-----------------------+-------------------+---------+
+
++----+------+-------------------+-----------------------+---------------------+----------------------+
+|name|type  |snapshot_id        |max_reference_age_in_ms|min_snapshots_to_keep|max_snapshot_age_in_ms|
++----+------+-------------------+-----------------------+---------------------+----------------------+
+|hw3 |TAG   |3421802235541120171|NULL                   |NULL                 |NULL                  |
+|main|BRANCH|6657210563737624238|NULL                   |NULL                 |NULL                  |
++----+------+-------------------+-----------------------+---------------------+----------------------+
+
++---+------+-----------+-----------+-----+
+|  k|stacks|old_medians|new_medians|added|
++---+------+-----------+-----------+-----+
+|  1|   605|         23|         43|   20|
+|  2|  6767|         65|        217|  152|
+|  3| 34958|         66|        410|  344|
++---+------+-----------+-----------+-----+
+
++---+--------------------------+----+--------+-----------+
+|k  |combo                     |paid|previous|current_net|
++---+--------------------------+----+--------+-----------+
+|3  |api | docker | git        |29  |NULL    |350000.0   |
+|3  |docker | sql | базы данных|29  |NULL    |350000.0   |
+|2  |git | kafka               |29  |NULL    |250000.0   |
+|3  |git | sql | базы данных   |29  |NULL    |350000.0   |
+|3  |go | postgresql | rest api|29  |NULL    |217500.0   |
+|3  |go | rabbitmq | sql       |29  |NULL    |300000.0   |
+|2  |postgresql | python       |29  |NULL    |210975.0   |
+|2  |postgresql | rest api     |29  |NULL    |217500.0   |
+|2  |rabbitmq | sql            |29  |NULL    |300000.0   |
+|3  |docker | postgresql | ооп |28  |NULL    |350000.0   |
++---+--------------------------+----+--------+-----------+
+

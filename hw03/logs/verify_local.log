@@ -1,0 +1,4 @@
+k=1: MapReduce (после отказа) == DuckDB: True
+k=2: MapReduce (после отказа) == DuckDB: True
+k=3: MapReduce (после отказа) == DuckDB: True
+RESULT: OK

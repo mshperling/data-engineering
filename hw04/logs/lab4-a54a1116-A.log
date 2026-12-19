@@ -1,0 +1,24 @@
+1797684095.117 A leader epoch=1
+1797684095.123 A resume=0/2537
+1797684095.127 A progress=150
+1797684095.784 A progress=300
+1797684096.442 A progress=450
+1797684097.100 A progress=600
+Connection dropped: socket connection broken
+Transition to CONNECTING
+1797684137.315 A progress=750
+Session has expired
+1797684137.973 A progress=900
+1797684138.626 A progress=1050
+1797684139.281 A progress=1200
+1797684139.936 A progress=1350
+1797684140.594 A progress=1500
+1797684141.251 A progress=1650
+1797684141.904 A progress=1800
+1797684142.559 A progress=1950
+1797684143.215 A progress=2100
+1797684143.871 A progress=2250
+1797684144.528 A progress=2400
+1797684145.183 A progress=2537
+1797684145.845 A HW3 match: distinct=6767 total=36299
+1797684145.857 A записал результат

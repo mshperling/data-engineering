@@ -1,0 +1,6 @@
+$ python3 verify.py
+ k  MR distinct  DB distinct   MR total   DB total  only MR  only DB diff cnt
+ 1          605          605      10651      10651        0        0        0
+ 2         6767         6767      36299      36299        0        0        0
+ 3        34958        34958     102229     102229        0        0        0
+RESULT: MapReduce == DuckDB (все ключи и счётчики совпали)

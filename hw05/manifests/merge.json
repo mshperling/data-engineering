@@ -1,0 +1,53 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "name": "merge"
+  },
+  "spec": {
+    "backoffLimit": 0,
+    "template": {
+      "spec": {
+        "restartPolicy": "Never",
+        "containers": [
+          {
+            "name": "pairs",
+            "image": "de-pairs:v1",
+            "imagePullPolicy": "Never",
+            "resources": {
+              "requests": {
+                "cpu": "250m",
+                "memory": "4Mi"
+              },
+              "limits": {
+                "cpu": "2",
+                "memory": "384Mi"
+              }
+            },
+            "args": [
+              "merge"
+            ],
+            "env": [
+              {
+                "name": "S3",
+                "value": "1"
+              },
+              {
+                "name": "PARTS",
+                "value": "4"
+              },
+              {
+                "name": "AWS_ACCESS_KEY_ID",
+                "value": "rustfsadmin"
+              },
+              {
+                "name": "AWS_SECRET_ACCESS_KEY",
+                "value": "rustfsadmin"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

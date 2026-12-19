@@ -1,0 +1,3 @@
+Filtered: 2537
+FENCING=0 pause=1797684097.312 failover=10.739s version=2 pointer=lab4-a54a1116-A.json
+FENCING=1 pause=1797684148.233 failover=11.783s version=1 pointer=lab4-20fa5058-B.json

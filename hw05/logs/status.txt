@@ -1,0 +1,11 @@
+NAME            READY   STATUS      RESTARTS   AGE
+measure-njh59   0/1     Completed   0          2m29s
+merge-72whf     0/1     Completed   0          33s
+oom-pzjl5       0/1     OOMKilled   0          2m29s
+rustfs          1/1     Running     0          2m29s
+split-0-gj4hs   0/1     Completed   0          72s
+split-1-jzgkk   0/1     Completed   0          72s
+split-2-k2t6d   0/1     Completed   0          72s
+split-3-7nvgd   0/1     Completed   0          72s
+tuned-fpmf9     0/1     Completed   0          82s
+upload-96bvf    0/1     Completed   0          82s

@@ -1,0 +1,14 @@
+RSS KiB 12640
+cgroup peak bytes 8335360
+
+HW3 MATCH 6767 36299
+go | postgresql 876
+docker | go 530
+go | sql 399
+go | kafka 384
+go | linux 377
+git | go 374
+docker | postgresql 366
+go | kubernetes 348
+go | redis 285
+go | rabbitmq 280

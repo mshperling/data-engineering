@@ -1,0 +1,1165 @@
+{
+ "n_go": 2537,
+ "n_sal_raw": 604,
+ "n_dedup": 1804,
+ "n_sal": 442,
+ "n_sal_skills": 356,
+ "median_all": 250000.0,
+ "median_all_raw": 250000.0,
+ "median_sal_skills": 250000.0,
+ "skills_per_vac": [
+  1878,
+  5.67,
+  5.0,
+  23,
+  10651,
+  36299.0,
+  102229.0
+ ],
+ "n_hist": [
+  [
+   1,
+   127
+  ],
+  [
+   2,
+   186
+  ],
+  [
+   3,
+   210
+  ],
+  [
+   4,
+   269
+  ],
+  [
+   5,
+   268
+  ],
+  [
+   6,
+   204
+  ],
+  [
+   7,
+   176
+  ],
+  [
+   8,
+   115
+  ],
+  [
+   9,
+   82
+  ],
+  [
+   10,
+   97
+  ],
+  [
+   11,
+   36
+  ],
+  [
+   12,
+   30
+  ],
+  [
+   13,
+   11
+  ],
+  [
+   14,
+   13
+  ],
+  [
+   15,
+   10
+  ],
+  [
+   16,
+   19
+  ],
+  [
+   17,
+   7
+  ],
+  [
+   18,
+   4
+  ],
+  [
+   19,
+   3
+  ],
+  [
+   20,
+   4
+  ],
+  [
+   21,
+   1
+  ],
+  [
+   23,
+   6
+  ]
+ ],
+ "pairs_up": [
+  {
+   "pair": "kafka | postgresql",
+   "base": "postgresql",
+   "added": "kafka",
+   "n_sal": 43,
+   "n_emp": 23,
+   "base_n_sal": 190,
+   "base_median": 250000.0,
+   "pair_median": 300000.0,
+   "uplift": 50000.0,
+   "uplift_pct": 20.0
+  },
+  {
+   "pair": "clickhouse | go",
+   "base": "go",
+   "added": "clickhouse",
+   "n_sal": 37,
+   "n_emp": 25,
+   "base_n_sal": 327,
+   "base_median": 250000.0,
+   "pair_median": 300000.0,
+   "uplift": 50000.0,
+   "uplift_pct": 20.0
+  },
+  {
+   "pair": "clickhouse | postgresql",
+   "base": "postgresql",
+   "added": "clickhouse",
+   "n_sal": 27,
+   "n_emp": 19,
+   "base_n_sal": 190,
+   "base_median": 250000.0,
+   "pair_median": 300000.0,
+   "uplift": 50000.0,
+   "uplift_pct": 20.0
+  },
+  {
+   "pair": "kafka | redis",
+   "base": "kafka",
+   "added": "redis",
+   "n_sal": 21,
+   "n_emp": 14,
+   "base_n_sal": 60,
+   "base_median": 257500.0,
+   "pair_median": 300000.0,
+   "uplift": 42500.0,
+   "uplift_pct": 16.5
+  },
+  {
+   "pair": "git | redis",
+   "base": "git",
+   "added": "redis",
+   "n_sal": 26,
+   "n_emp": 18,
+   "base_n_sal": 133,
+   "base_median": 200000.0,
+   "pair_median": 232500.0,
+   "uplift": 32500.0,
+   "uplift_pct": 16.3
+  },
+  {
+   "pair": "git | grpc",
+   "base": "git",
+   "added": "grpc",
+   "n_sal": 20,
+   "n_emp": 17,
+   "base_n_sal": 133,
+   "base_median": 200000.0,
+   "pair_median": 228625.0,
+   "uplift": 28625.0,
+   "uplift_pct": 14.3
+  },
+  {
+   "pair": "go | rabbitmq",
+   "base": "go",
+   "added": "rabbitmq",
+   "n_sal": 65,
+   "n_emp": 36,
+   "base_n_sal": 327,
+   "base_median": 250000.0,
+   "pair_median": 261000.0,
+   "uplift": 11000.0,
+   "uplift_pct": 4.4
+  },
+  {
+   "pair": "git | rest",
+   "base": "git",
+   "added": "rest",
+   "n_sal": 23,
+   "n_emp": 17,
+   "base_n_sal": 133,
+   "base_median": 200000.0,
+   "pair_median": 210975.0,
+   "uplift": 10975.0,
+   "uplift_pct": 5.5
+  },
+  {
+   "pair": "docker | kubernetes",
+   "base": "docker",
+   "added": "kubernetes",
+   "n_sal": 34,
+   "n_emp": 28,
+   "base_n_sal": 134,
+   "base_median": 240000.0,
+   "pair_median": 250000.0,
+   "uplift": 10000.0,
+   "uplift_pct": 4.2
+  },
+  {
+   "pair": "docker | rabbitmq",
+   "base": "docker",
+   "added": "rabbitmq",
+   "n_sal": 32,
+   "n_emp": 23,
+   "base_n_sal": 134,
+   "base_median": 240000.0,
+   "pair_median": 250000.0,
+   "uplift": 10000.0,
+   "uplift_pct": 4.2
+  }
+ ],
+ "pairs_down": [
+  {
+   "pair": "git | mysql",
+   "base": "git",
+   "added": "mysql",
+   "n_sal": 34,
+   "n_emp": 24,
+   "base_n_sal": 133,
+   "base_median": 200000.0,
+   "pair_median": 127750.0,
+   "uplift": -72250.0,
+   "uplift_pct": -36.1
+  },
+  {
+   "pair": "go | rest api",
+   "base": "go",
+   "added": "rest api",
+   "n_sal": 30,
+   "n_emp": 23,
+   "base_n_sal": 327,
+   "base_median": 250000.0,
+   "pair_median": 190000.0,
+   "uplift": -60000.0,
+   "uplift_pct": -24.0
+  },
+  {
+   "pair": "go | mysql",
+   "base": "go",
+   "added": "mysql",
+   "n_sal": 59,
+   "n_emp": 45,
+   "base_n_sal": 327,
+   "base_median": 250000.0,
+   "pair_median": 200000.0,
+   "uplift": -50000.0,
+   "uplift_pct": -20.0
+  },
+  {
+   "pair": "go | python",
+   "base": "go",
+   "added": "python",
+   "n_sal": 37,
+   "n_emp": 30,
+   "base_n_sal": 327,
+   "base_median": 250000.0,
+   "pair_median": 200000.0,
+   "uplift": -50000.0,
+   "uplift_pct": -20.0
+  },
+  {
+   "pair": "backend | go",
+   "base": "go",
+   "added": "backend",
+   "n_sal": 29,
+   "n_emp": 20,
+   "base_n_sal": 327,
+   "base_median": 250000.0,
+   "pair_median": 200000.0,
+   "uplift": -50000.0,
+   "uplift_pct": -20.0
+  },
+  {
+   "pair": "mysql | postgresql",
+   "base": "postgresql",
+   "added": "mysql",
+   "n_sal": 29,
+   "n_emp": 22,
+   "base_n_sal": 190,
+   "base_median": 250000.0,
+   "pair_median": 200000.0,
+   "uplift": -50000.0,
+   "uplift_pct": -20.0
+  },
+  {
+   "pair": "postgresql | python",
+   "base": "postgresql",
+   "added": "python",
+   "n_sal": 20,
+   "n_emp": 13,
+   "base_n_sal": 190,
+   "base_median": 250000.0,
+   "pair_median": 201250.0,
+   "uplift": -48750.0,
+   "uplift_pct": -19.5
+  },
+  {
+   "pair": "git | python",
+   "base": "git",
+   "added": "python",
+   "n_sal": 22,
+   "n_emp": 15,
+   "base_n_sal": 133,
+   "base_median": 200000.0,
+   "pair_median": 155000.0,
+   "uplift": -45000.0,
+   "uplift_pct": -22.5
+  },
+  {
+   "pair": "docker | mysql",
+   "base": "docker",
+   "added": "mysql",
+   "n_sal": 28,
+   "n_emp": 22,
+   "base_n_sal": 134,
+   "base_median": 240000.0,
+   "pair_median": 200000.0,
+   "uplift": -40000.0,
+   "uplift_pct": -16.7
+  },
+  {
+   "pair": "git | go",
+   "base": "go",
+   "added": "git",
+   "n_sal": 116,
+   "n_emp": 83,
+   "base_n_sal": 327,
+   "base_median": 250000.0,
+   "pair_median": 217500.0,
+   "uplift": -32500.0,
+   "uplift_pct": -13.0
+  }
+ ],
+ "triples_up": [
+  {
+   "triple": "clickhouse | git | go",
+   "base_pair": "git | go",
+   "added": "clickhouse",
+   "n_sal": 15,
+   "n_emp": 11,
+   "base_n_sal": 116,
+   "base_median": 217500.0,
+   "triple_median": 300000.0,
+   "uplift": 82500.0,
+   "uplift_pct": 37.9
+  },
+  {
+   "triple": "clickhouse | docker | go",
+   "base_pair": "docker | go",
+   "added": "clickhouse",
+   "n_sal": 16,
+   "n_emp": 12,
+   "base_n_sal": 126,
+   "base_median": 240000.0,
+   "triple_median": 300000.0,
+   "uplift": 60000.0,
+   "uplift_pct": 25.0
+  },
+  {
+   "triple": "clickhouse | go | postgresql",
+   "base_pair": "go | postgresql",
+   "added": "clickhouse",
+   "n_sal": 25,
+   "n_emp": 17,
+   "base_n_sal": 176,
+   "base_median": 250000.0,
+   "triple_median": 300000.0,
+   "uplift": 50000.0,
+   "uplift_pct": 20.0
+  },
+  {
+   "triple": "go | kafka | redis",
+   "base_pair": "go | kafka",
+   "added": "redis",
+   "n_sal": 21,
+   "n_emp": 14,
+   "base_n_sal": 59,
+   "base_median": 250000.0,
+   "triple_median": 300000.0,
+   "uplift": 50000.0,
+   "uplift_pct": 20.0
+  },
+  {
+   "triple": "go | postgresql | базы данных",
+   "base_pair": "go | postgresql",
+   "added": "базы данных",
+   "n_sal": 18,
+   "n_emp": 10,
+   "base_n_sal": 176,
+   "base_median": 250000.0,
+   "triple_median": 300000.0,
+   "uplift": 50000.0,
+   "uplift_pct": 20.0
+  },
+  {
+   "triple": "go | mysql | php",
+   "base_pair": "go | mysql",
+   "added": "php",
+   "n_sal": 15,
+   "n_emp": 12,
+   "base_n_sal": 59,
+   "base_median": 200000.0,
+   "triple_median": 250000.0,
+   "uplift": 50000.0,
+   "uplift_pct": 25.0
+  },
+  {
+   "triple": "api | docker | go",
+   "base_pair": "docker | go",
+   "added": "api",
+   "n_sal": 18,
+   "n_emp": 9,
+   "base_n_sal": 126,
+   "base_median": 240000.0,
+   "triple_median": 287500.0,
+   "uplift": 47500.0,
+   "uplift_pct": 19.8
+  },
+  {
+   "triple": "go | kafka | postgresql",
+   "base_pair": "go | postgresql",
+   "added": "kafka",
+   "n_sal": 42,
+   "n_emp": 22,
+   "base_n_sal": 176,
+   "base_median": 250000.0,
+   "triple_median": 290000.0,
+   "uplift": 40000.0,
+   "uplift_pct": 16.0
+  },
+  {
+   "triple": "go | mongodb | rabbitmq",
+   "base_pair": "go | rabbitmq",
+   "added": "mongodb",
+   "n_sal": 15,
+   "n_emp": 7,
+   "base_n_sal": 65,
+   "base_median": 261000.0,
+   "triple_median": 300000.0,
+   "uplift": 39000.0,
+   "uplift_pct": 14.9
+  },
+  {
+   "triple": "go | mongodb | redis",
+   "base_pair": "go | redis",
+   "added": "mongodb",
+   "n_sal": 16,
+   "n_emp": 11,
+   "base_n_sal": 69,
+   "base_median": 250000.0,
+   "triple_median": 287500.0,
+   "uplift": 37500.0,
+   "uplift_pct": 15.0
+  }
+ ],
+ "triples_down": [
+  {
+   "triple": "git | mysql | postgresql",
+   "base_pair": "git | postgresql",
+   "added": "mysql",
+   "n_sal": 16,
+   "n_emp": 12,
+   "base_n_sal": 83,
+   "base_median": 217500.0,
+   "triple_median": 113100.0,
+   "uplift": -104400.0,
+   "uplift_pct": -48.0
+  },
+  {
+   "triple": "go | linux | mysql",
+   "base_pair": "go | linux",
+   "added": "mysql",
+   "n_sal": 16,
+   "n_emp": 14,
+   "base_n_sal": 73,
+   "base_median": 235000.0,
+   "triple_median": 155000.0,
+   "uplift": -80000.0,
+   "uplift_pct": -34.0
+  },
+  {
+   "triple": "git | go | mysql",
+   "base_pair": "git | go",
+   "added": "mysql",
+   "n_sal": 29,
+   "n_emp": 22,
+   "base_n_sal": 116,
+   "base_median": 217500.0,
+   "triple_median": 150000.0,
+   "uplift": -67500.0,
+   "uplift_pct": -31.0
+  },
+  {
+   "triple": "docker | kubernetes | redis",
+   "base_pair": "docker | kubernetes",
+   "added": "redis",
+   "n_sal": 16,
+   "n_emp": 14,
+   "base_n_sal": 34,
+   "base_median": 250000.0,
+   "triple_median": 200000.0,
+   "uplift": -50000.0,
+   "uplift_pct": -20.0
+  },
+  {
+   "triple": "docker | go | mysql",
+   "base_pair": "docker | go",
+   "added": "mysql",
+   "n_sal": 26,
+   "n_emp": 21,
+   "base_n_sal": 126,
+   "base_median": 240000.0,
+   "triple_median": 200000.0,
+   "uplift": -40000.0,
+   "uplift_pct": -16.7
+  },
+  {
+   "triple": "backend | docker | go",
+   "base_pair": "docker | go",
+   "added": "backend",
+   "n_sal": 16,
+   "n_emp": 14,
+   "base_n_sal": 126,
+   "base_median": 240000.0,
+   "triple_median": 200000.0,
+   "uplift": -40000.0,
+   "uplift_pct": -16.7
+  },
+  {
+   "triple": "go | python | sql",
+   "base_pair": "go | sql",
+   "added": "python",
+   "n_sal": 15,
+   "n_emp": 13,
+   "base_n_sal": 76,
+   "base_median": 239500.0,
+   "triple_median": 200000.0,
+   "uplift": -39500.0,
+   "uplift_pct": -16.5
+  },
+  {
+   "triple": "go | postgresql | python",
+   "base_pair": "go | postgresql",
+   "added": "python",
+   "n_sal": 17,
+   "n_emp": 13,
+   "base_n_sal": 176,
+   "base_median": 250000.0,
+   "triple_median": 210975.0,
+   "uplift": -39025.0,
+   "uplift_pct": -15.6
+  },
+  {
+   "triple": "go | kubernetes | redis",
+   "base_pair": "go | kubernetes",
+   "added": "redis",
+   "n_sal": 18,
+   "n_emp": 16,
+   "base_n_sal": 50,
+   "base_median": 255500.0,
+   "triple_median": 220000.0,
+   "uplift": -35500.0,
+   "uplift_pct": -13.9
+  },
+  {
+   "triple": "git | go | linux",
+   "base_pair": "go | linux",
+   "added": "git",
+   "n_sal": 36,
+   "n_emp": 28,
+   "base_n_sal": 73,
+   "base_median": 235000.0,
+   "triple_median": 200000.0,
+   "uplift": -35000.0,
+   "uplift_pct": -14.9
+  }
+ ],
+ "n_pairs_eval": 60,
+ "n_triples_eval": 85,
+ "singles": [
+  {
+   "skill": "clickhouse",
+   "n_sal": 41,
+   "med": 300000.0
+  },
+  {
+   "skill": "kubernetes",
+   "n_sal": 54,
+   "med": 263000.0
+  },
+  {
+   "skill": "kafka",
+   "n_sal": 60,
+   "med": 257500.0
+  },
+  {
+   "skill": "postgresql",
+   "n_sal": 190,
+   "med": 250000.0
+  },
+  {
+   "skill": "rabbitmq",
+   "n_sal": 71,
+   "med": 250000.0
+  },
+  {
+   "skill": "redis",
+   "n_sal": 72,
+   "med": 250000.0
+  },
+  {
+   "skill": "go",
+   "n_sal": 327,
+   "med": 250000.0
+  },
+  {
+   "skill": "mongodb",
+   "n_sal": 32,
+   "med": 250000.0
+  },
+  {
+   "skill": "api",
+   "n_sal": 34,
+   "med": 250000.0
+  },
+  {
+   "skill": "grpc",
+   "n_sal": 57,
+   "med": 250000.0
+  },
+  {
+   "skill": "docker",
+   "n_sal": 134,
+   "med": 240000.0
+  },
+  {
+   "skill": "linux",
+   "n_sal": 79,
+   "med": 226200.0
+  },
+  {
+   "skill": "sql",
+   "n_sal": 87,
+   "med": 217500.0
+  },
+  {
+   "skill": "rest",
+   "n_sal": 41,
+   "med": 217500.0
+  },
+  {
+   "skill": "php",
+   "n_sal": 34,
+   "med": 200000.0
+  },
+  {
+   "skill": "git",
+   "n_sal": 133,
+   "med": 200000.0
+  },
+  {
+   "skill": "ооп",
+   "n_sal": 34,
+   "med": 200000.0
+  },
+  {
+   "skill": "mysql",
+   "n_sal": 66,
+   "med": 200000.0
+  },
+  {
+   "skill": "rest api",
+   "n_sal": 30,
+   "med": 190000.0
+  },
+  {
+   "skill": "python",
+   "n_sal": 43,
+   "med": 160000.0
+  }
+ ],
+ "regions": [
+  "Москва",
+  "Санкт-Петербург",
+  "Екатеринбург"
+ ],
+ "n_vr": 2103,
+ "region_metrics": [
+  {
+   "area": "Москва",
+   "vacancies": 1294,
+   "share_of_go_pct": 61.5,
+   "with_salary": 281,
+   "p25": 217500.0,
+   "median": 300000.0,
+   "p75": 350000.0,
+   "senior_pct": 74.9,
+   "no_exp_pct": 2.0,
+   "remote_pct": 38.9,
+   "skills_per_vac": 5.5
+  },
+  {
+   "area": "Санкт-Петербург",
+   "vacancies": 297,
+   "share_of_go_pct": 14.1,
+   "with_salary": 68,
+   "p25": 213125.0,
+   "median": 267500.0,
+   "p75": 379125.0,
+   "senior_pct": 73.7,
+   "no_exp_pct": 1.3,
+   "remote_pct": 34.7,
+   "skills_per_vac": 5.5
+  },
+  {
+   "area": "Екатеринбург",
+   "vacancies": 64,
+   "share_of_go_pct": 3.0,
+   "with_salary": 19,
+   "p25": 120000.0,
+   "median": 200000.0,
+   "p75": 251150.0,
+   "senior_pct": 54.7,
+   "no_exp_pct": 0.0,
+   "remote_pct": 45.3,
+   "skills_per_vac": 5.2
+  }
+ ],
+ "region_top": {
+  "1": {
+   "Москва": [
+    [
+     "go",
+     894,
+     93.3
+    ],
+    [
+     "postgresql",
+     457,
+     47.7
+    ],
+    [
+     "docker",
+     296,
+     30.9
+    ],
+    [
+     "kubernetes",
+     213,
+     22.2
+    ],
+    [
+     "kafka",
+     205,
+     21.4
+    ],
+    [
+     "sql",
+     194,
+     20.3
+    ]
+   ],
+   "Санкт-Петербург": [
+    [
+     "go",
+     224,
+     96.6
+    ],
+    [
+     "postgresql",
+     116,
+     50.0
+    ],
+    [
+     "docker",
+     75,
+     32.3
+    ],
+    [
+     "kubernetes",
+     52,
+     22.4
+    ],
+    [
+     "sql",
+     50,
+     21.6
+    ],
+    [
+     "kafka",
+     44,
+     19.0
+    ]
+   ],
+   "Екатеринбург": [
+    [
+     "go",
+     38,
+     86.4
+    ],
+    [
+     "postgresql",
+     17,
+     38.6
+    ],
+    [
+     "linux",
+     12,
+     27.3
+    ],
+    [
+     "docker",
+     10,
+     22.7
+    ],
+    [
+     "sql",
+     10,
+     22.7
+    ],
+    [
+     "git",
+     9,
+     20.5
+    ]
+   ]
+  },
+  "2": {
+   "Москва": [
+    [
+     "go | postgresql",
+     433,
+     45.2
+    ],
+    [
+     "docker | go",
+     279,
+     29.1
+    ],
+    [
+     "go | kubernetes",
+     204,
+     21.3
+    ],
+    [
+     "go | kafka",
+     198,
+     20.7
+    ]
+   ],
+   "Санкт-Петербург": [
+    [
+     "go | postgresql",
+     111,
+     47.8
+    ],
+    [
+     "docker | go",
+     74,
+     31.9
+    ],
+    [
+     "docker | postgresql",
+     53,
+     22.8
+    ],
+    [
+     "go | kubernetes",
+     50,
+     21.6
+    ]
+   ],
+   "Екатеринбург": [
+    [
+     "go | postgresql",
+     16,
+     36.4
+    ],
+    [
+     "go | linux",
+     11,
+     25.0
+    ],
+    [
+     "docker | go",
+     10,
+     22.7
+    ],
+    [
+     "go | python",
+     9,
+     20.5
+    ]
+   ]
+  },
+  "3": {
+   "Москва": [
+    [
+     "docker | go | postgresql",
+     175,
+     18.3
+    ],
+    [
+     "go | kafka | postgresql",
+     139,
+     14.5
+    ],
+    [
+     "go | kubernetes | postgresql",
+     127,
+     13.3
+    ],
+    [
+     "docker | go | kubernetes",
+     116,
+     12.1
+    ]
+   ],
+   "Санкт-Петербург": [
+    [
+     "docker | go | postgresql",
+     52,
+     22.4
+    ],
+    [
+     "go | kafka | postgresql",
+     30,
+     12.9
+    ],
+    [
+     "go | kubernetes | postgresql",
+     29,
+     12.5
+    ],
+    [
+     "go | postgresql | sql",
+     27,
+     11.6
+    ]
+   ],
+   "Екатеринбург": [
+    [
+     "docker | go | postgresql",
+     6,
+     13.6
+    ],
+    [
+     "go | postgresql | rabbitmq",
+     6,
+     13.6
+    ],
+    [
+     "docker | git | go",
+     5,
+     11.4
+    ],
+    [
+     "docker | go | python",
+     5,
+     11.4
+    ]
+   ]
+  }
+ },
+ "region_lift": {
+  "Москва": [
+   [
+    "kafka",
+    21.4,
+    17.0
+   ],
+   [
+    "git",
+    19.8,
+    15.6
+   ],
+   [
+    "kubernetes",
+    22.2,
+    18.8
+   ],
+   [
+    "торговая площадка",
+    2.9,
+    0.0
+   ],
+   [
+    "grpc",
+    12.1,
+    9.8
+   ]
+  ],
+  "Санкт-Петербург": [
+   [
+    "backend",
+    10.8,
+    5.6
+   ],
+   [
+    "разработка логистики",
+    6.0,
+    1.9
+   ],
+   [
+    "clickhouse",
+    12.9,
+    9.2
+   ],
+   [
+    "go",
+    96.6,
+    93.0
+   ],
+   [
+    "финансы",
+    3.9,
+    0.8
+   ]
+  ],
+  "Екатеринбург": [
+   [
+    "python",
+    20.5,
+    8.1
+   ],
+   [
+    "linux",
+    27.3,
+    18.8
+   ],
+   [
+    "rabbitmq",
+    18.2,
+    14.0
+   ],
+   [
+    "sql",
+    22.7,
+    20.5
+   ],
+   [
+    "git",
+    20.5,
+    18.8
+   ]
+  ]
+ },
+ "region_skill_median": [
+  [
+   "Екатеринбург",
+   "docker",
+   5,
+   300000.0
+  ],
+  [
+   "Екатеринбург",
+   "go",
+   12,
+   217500.0
+  ],
+  [
+   "Екатеринбург",
+   "postgresql",
+   7,
+   230000.0
+  ],
+  [
+   "Екатеринбург",
+   "redis",
+   3,
+   230000.0
+  ],
+  [
+   "Москва",
+   "docker",
+   90,
+   270000.0
+  ],
+  [
+   "Москва",
+   "go",
+   209,
+   282750.0
+  ],
+  [
+   "Москва",
+   "kafka",
+   42,
+   290000.0
+  ],
+  [
+   "Москва",
+   "kubernetes",
+   40,
+   275000.0
+  ],
+  [
+   "Москва",
+   "postgresql",
+   119,
+   280000.0
+  ],
+  [
+   "Москва",
+   "redis",
+   44,
+   260000.0
+  ],
+  [
+   "Санкт-Петербург",
+   "docker",
+   23,
+   250000.0
+  ],
+  [
+   "Санкт-Петербург",
+   "go",
+   52,
+   267500.0
+  ],
+  [
+   "Санкт-Петербург",
+   "kafka",
+   4,
+   399000.0
+  ],
+  [
+   "Санкт-Петербург",
+   "kubernetes",
+   8,
+   232500.0
+  ],
+  [
+   "Санкт-Петербург",
+   "postgresql",
+   27,
+   300000.0
+  ],
+  [
+   "Санкт-Петербург",
+   "redis",
+   13,
+   250000.0
+  ]
+ ]
+}

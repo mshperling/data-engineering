@@ -1,0 +1,13 @@
+WARNING: RUSTFS_ACCESS_KEY uses the default rustfsadmin credential. Set non-default credentials for production deployments; with an all-default pair, multi-node clusters additionally need RUSTFS_RPC_SECRET to derive internode RPC auth.
+WARNING: RUSTFS_SECRET_KEY uses the default rustfsadmin credential. Set non-default credentials for production deployments; with an all-default pair, multi-node clusters additionally need RUSTFS_RPC_SECRET to derive internode RPC auth.
+Initializing data directories: /data/disk1 /data/disk2 /data/disk3 /data/disk4 /data/disk5 /data/disk6 /data/disk7 /data/disk8
+  mkdir -p /data/disk1
+  mkdir -p /data/disk2
+  mkdir -p /data/disk3
+  mkdir -p /data/disk4
+  mkdir -p /data/disk5
+  mkdir -p /data/disk6
+  mkdir -p /data/disk7
+  mkdir -p /data/disk8
+Initializing log directory: /logs
+Starting: /usr/bin/rustfs  /data/disk1 /data/disk2 /data/disk3 /data/disk4 /data/disk5 /data/disk6 /data/disk7 /data/disk8

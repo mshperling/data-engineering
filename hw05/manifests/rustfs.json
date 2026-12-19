@@ -1,0 +1,52 @@
+{
+  "apiVersion": "v1",
+  "kind": "Pod",
+  "metadata": {
+    "name": "rustfs",
+    "labels": {
+      "app": "rustfs"
+    }
+  },
+  "spec": {
+    "containers": [
+      {
+        "name": "rustfs",
+        "image": "rustfs/rustfs:1.0.1",
+        "imagePullPolicy": "Never",
+        "env": [
+          {
+            "name": "RUSTFS_VOLUMES",
+            "value": "/data/disk{1...8}"
+          },
+          {
+            "name": "RUSTFS_UNSAFE_BYPASS_DISK_CHECK",
+            "value": "true"
+          },
+          {
+            "name": "RUSTFS_ACCESS_KEY",
+            "value": "rustfsadmin"
+          },
+          {
+            "name": "RUSTFS_SECRET_KEY",
+            "value": "rustfsadmin"
+          }
+        ],
+        "volumeMounts": [
+          {
+            "name": "store",
+            "mountPath": "/data"
+          }
+        ]
+      }
+    ],
+    "securityContext": {
+      "fsGroup": 10001
+    },
+    "volumes": [
+      {
+        "name": "store",
+        "emptyDir": {}
+      }
+    ]
+  }
+}

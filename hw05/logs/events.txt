@@ -1,0 +1,13 @@
+LAST SEEN   TYPE      REASON             OBJECT        MESSAGE
+11s         Normal    Scheduled          pod/low       Successfully assigned de-schedule/low to de5-control-plane
+11s         Normal    Pulled             pod/low       Container image "de-pairs:v1" already present on machine
+11s         Normal    Created            pod/low       Created container: idle
+11s         Normal    Started            pod/low       Started container idle
+10s         Warning   FailedScheduling   pod/waiting   0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+3s          Warning   FailedScheduling   pod/high      0/1 nodes are available: 1 Insufficient cpu.
+3s          Normal    Preempted          pod/low       Preempted by pod d664c8b4-a95f-41a8-a94e-1a1838da52eb on node de5-control-plane
+3s          Normal    Killing            pod/low       Stopping container idle
+1s          Normal    Scheduled          pod/high      Successfully assigned de-schedule/high to de5-control-plane
+1s          Normal    Pulled             pod/high      Container image "de-pairs:v1" already present on machine
+1s          Normal    Created            pod/high      Created container: idle
+1s          Normal    Started            pod/high      Started container idle

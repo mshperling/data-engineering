@@ -1,0 +1,21 @@
+$ aws --endpoint-url http://127.0.0.1:9000 s3 ls s3://hh-lake/ --recursive --human-readable | grep -v hh_json/
+2026-10-20 18:11:53  109.3 KiB curated/go/go_vacancies.parquet
+2026-10-20 17:45:09  808.4 MiB raw/it_vacancies_2024.csv
+2026-10-20 18:11:54    4 Bytes results/analysis/go/_SUCCESS.csv
+2026-10-20 18:11:54    4.1 KiB results/analysis/go/pair_uplift.csv
+2026-10-20 18:11:54   24.0 KiB results/analysis/go/regions_k1.csv
+2026-10-20 18:11:54  300.7 KiB results/analysis/go/regions_k2.csv
+2026-10-20 18:11:54    1.7 MiB results/analysis/go/regions_k3.csv
+2026-10-20 18:11:54    7.0 KiB results/analysis/go/triple_uplift.csv
+2026-10-20 18:12:12    1.6 KiB results/bench/go/bench.json
+2026-10-20 18:11:53   11.2 KiB results/duckdb/go/k1.csv
+2026-10-20 18:11:53  195.3 KiB results/duckdb/go/k2.csv
+2026-10-20 18:11:53    1.4 MiB results/duckdb/go/k3.csv
+2026-10-20 17:59:27   11.8 KiB results/mapreduce/go/k1.csv
+2026-10-20 17:59:27  201.8 KiB results/mapreduce/go/k2.csv
+2026-10-20 17:59:27    1.4 MiB results/mapreduce/go/k3.csv
+2026-10-20 17:59:27  348 Bytes results/mapreduce/go/stats.json
+
+$ aws --endpoint-url http://127.0.0.1:9000 s3 ls s3://hh-lake/raw/hh_json/ --summarize | tail -2
+Total Objects: 10000
+   Total Size: 54984037

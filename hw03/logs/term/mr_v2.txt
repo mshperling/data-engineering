@@ -1,0 +1,27 @@
+$ python3 mr/run_skills.py --ks 1,2,3 --version v2 --workers 2
+[job] s3://hh-lake/raw/it_vacancies_2024.csv size=847619384 B, splits=13 x 64 MiB, chunk=1024 KiB, reducers=4, workers=2, combiner=True
+[map 00] attempt 1 OK    1.7s  bytes=68157440 chunks=65 records=18089 matched=195 out=8789
+[map 01] attempt 1 OK    1.5s  bytes=68157440 chunks=65 records=18173 matched=195 out=5139
+[map 02] attempt 1 OK    1.5s  bytes=68157440 chunks=65 records=18593 matched=158 out=4865
+[map 03] attempt 1 OK    1.4s  bytes=68157440 chunks=65 records=18241 matched=209 out=4811
+[map 04] attempt 1 OK    1.4s  bytes=68157440 chunks=65 records=18419 matched=202 out=6218
+[map 05] attempt 1 OK    1.5s  bytes=68157440 chunks=65 records=18343 matched=234 out=6191
+[map 06] attempt 1 OK    1.7s  bytes=68157440 chunks=65 records=18140 matched=267 out=7100
+[map 07] attempt 1 OK    1.6s  bytes=68157440 chunks=65 records=18545 matched=189 out=5523
+[map 08] attempt 1 OK    1.5s  bytes=68157440 chunks=65 records=17780 matched=164 out=8227
+[map 09] attempt 1 OK    1.6s  bytes=68157440 chunks=65 records=18337 matched=156 out=6553
+[map 10] attempt 1 OK    1.6s  bytes=68157440 chunks=65 records=17792 matched=235 out=9653
+[map 11] attempt 1 OK    1.5s  bytes=68157440 chunks=65 records=17693 matched=175 out=8201
+[map 12] attempt 1 OK    0.5s  bytes=42313016 chunks=41 records=11244 matched=158 out=7381
+[shuffle] map output records: 88651
+[reduce 0] keys=10609
+[reduce 1] keys=10431
+[reduce 2] keys=10761
+[reduce 3] keys=10529
+[out] k=1: 605 keys -> s3://hh-lake/results/mapreduce/go/k1.csv
+[top k=1] go=1768; postgresql=919; docker=550; sql=417; git=400
+[out] k=2: 6767 keys -> s3://hh-lake/results/mapreduce/go/k2.csv
+[top k=2] go | postgresql=876; docker | go=530; go | sql=399; go | kafka=384; go | linux=377
+[out] k=3: 34958 keys -> s3://hh-lake/results/mapreduce/go/k3.csv
+[top k=3] docker | go | postgresql=354; go | kafka | postgresql=269; git | go | postgresql=232; go | kubernetes | postgresql=213; go | postgresql | sql=206
+[stats] {"version": "v2", "ks": [1, 2, 3], "wall_s": 9.98, "records": 229389, "matched": 2537, "with_skills": 1878, "prefiltered": 216130, "s3_bytes": 860202296, "s3_chunks": 821, "map_output_records": 88651, ...}

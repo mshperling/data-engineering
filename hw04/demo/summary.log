@@ -1,0 +1,2 @@
+FENCING=0 pause=1797684875.865 failover=10.129s version=2 pointer=lab4-1d3a5076-A.json
+FENCING=1 pause=1797684926.772 failover=11.176s version=1 pointer=lab4-4f4f3f33-B.json

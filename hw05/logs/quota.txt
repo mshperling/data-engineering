@@ -1,0 +1,6 @@
+Name:         cpu
+Namespace:    de-schedule
+Resource      Used  Hard
+--------      ----  ----
+requests.cpu  0     1
+Error from server (Forbidden): error when creating "manifests/quota-test.json": pods "quota-test" is forbidden: exceeded quota: cpu, requested: requests.cpu=2, used: requests.cpu=0, limited: requests.cpu=1

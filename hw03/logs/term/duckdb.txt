@@ -1,0 +1,6 @@
+$ python3 sql/run_duckdb.py
+[duckdb] wall_s = 3.77
+[duckdb] matched = 2537  with_skills = 1878
+[duckdb] k1: distinct=605 total=10651 top: go=1768; postgresql=919; docker=550; sql=417; git=400
+[duckdb] k2: distinct=6767 total=36299 top: go | postgresql=876; docker | go=530; go | sql=399; go | kafka=384; go | linux=377
+[duckdb] k3: distinct=34958 total=102229 top: docker | go | postgresql=354; go | kafka | postgresql=269; git | go | postgresql=232; go | kubernetes | postgresql=213; go | postgresql | sql=206

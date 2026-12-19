@@ -1,0 +1,71 @@
+Name:             oom-pzjl5
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             de5-control-plane/172.22.0.2
+Start Time:       Sat, 19 Dec 2026 15:48:33 +0300
+Labels:           batch.kubernetes.io/controller-uid=9a6cb1b9-e9c5-4114-b601-831ab7c0c714
+                  batch.kubernetes.io/job-name=oom
+                  controller-uid=9a6cb1b9-e9c5-4114-b601-831ab7c0c714
+                  job-name=oom
+Annotations:      <none>
+Status:           Failed
+IP:               10.244.0.5
+IPs:
+  IP:           10.244.0.5
+Controlled By:  Job/oom
+Containers:
+  pairs:
+    Container ID:   containerd://91b75cb808699f1552265be004ab38f6b13b60a1f5830443c9add9a5de617b33
+    Image:          de-pairs:v1
+    Image ID:       sha256:0ac28028a5f118296cba5f7813bb3520dfbd2b477c365ccede16f56cfadb0dfe
+    Port:           <none>
+    Host Port:      <none>
+    State:          Terminated
+      Reason:       OOMKilled
+      Exit Code:    137
+      Started:      Sat, 19 Dec 2026 15:49:22 +0300
+      Finished:     Sat, 19 Dec 2026 15:49:22 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     2
+      memory:  6Mi
+    Requests:
+      cpu:        250m
+      memory:     4Mi
+    Environment:  <none>
+    Mounts:
+      /data from input (ro)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-zls9c (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  input:
+    Type:          HostPath (bare host directory volume)
+    Path:          /course
+    HostPathType:  Directory
+  kube-api-access-zls9c:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason             Age                From               Message
+  ----     ------             ----               ----               -------
+  Normal   Scheduled          59s                default-scheduler  Successfully assigned default/oom-pzjl5 to de5-control-plane
+  Warning  ErrImageNeverPull  22s (x5 over 59s)  kubelet            Container image "de-pairs:v1" is not present with pull policy of Never
+  Warning  Failed             22s (x5 over 59s)  kubelet            Error: ErrImageNeverPull
+  Normal   Pulled             11s                kubelet            Container image "de-pairs:v1" already present on machine
+  Normal   Created            11s                kubelet            Created container: pairs
+  Normal   Started            10s                kubelet            Started container pairs

@@ -1,0 +1,23 @@
+[job] s3://hh-lake/raw/it_vacancies_2024.csv size=847619384 B, splits=13 x 64 MiB, chunk=1024 KiB, reducers=4, workers=2, combiner=False
+[map 00] attempt 1 OK    2.3s  bytes=68157440 chunks=65 records=18089 matched=195 out=16594
+[map 01] attempt 1 OK    2.1s  bytes=68157440 chunks=65 records=18173 matched=195 out=7867
+[map 02] attempt 1 OK    2.1s  bytes=68157440 chunks=65 records=18593 matched=158 out=7815
+[map 03] attempt 1 OK    2.2s  bytes=68157440 chunks=65 records=18241 matched=209 out=8942
+[map 04] attempt 1 OK    2.2s  bytes=68157440 chunks=65 records=18419 matched=202 out=10374
+[map 05] attempt 1 OK    2.1s  bytes=68157440 chunks=65 records=18343 matched=234 out=11136
+[map 06] attempt 1 OK    2.1s  bytes=68157440 chunks=65 records=18140 matched=267 out=12977
+[map 07] attempt 1 OK    2.1s  bytes=68157440 chunks=65 records=18545 matched=189 out=9411
+[map 08] attempt 1 OK    2.1s  bytes=68157440 chunks=65 records=17780 matched=164 out=14089
+[map 09] attempt 1 OK    2.1s  bytes=68157440 chunks=65 records=18337 matched=156 out=11017
+[map 10] attempt 1 OK    2.0s  bytes=68157440 chunks=65 records=17792 matched=235 out=15202
+[map 11] attempt 1 OK    2.0s  bytes=68157440 chunks=65 records=17693 matched=175 out=11958
+[map 12] attempt 1 OK    0.7s  bytes=42313016 chunks=41 records=11244 matched=158 out=11797
+[shuffle] map output records: 149179
+[reduce 0] keys=10609
+[reduce 1] keys=10431
+[reduce 2] keys=10761
+[reduce 3] keys=10529
+[top k=1] go=1768; postgresql=919; docker=550; sql=417; git=400
+[top k=2] go | postgresql=876; docker | go=530; go | sql=399; go | kafka=384; go | linux=377
+[top k=3] docker | go | postgresql=354; go | kafka | postgresql=269; git | go | postgresql=232; go | kubernetes | postgresql=213; go | postgresql | sql=206
+[stats] {"version": "v1", "ks": [1, 2, 3], "wall_s": 13.71, "records": 229389, "matched": 2537, "with_skills": 1878, "prefiltered": 0, "s3_bytes": 860202296, "s3_chunks": 821, "map_output_records": 149179, "k1_distinct": 605, "k1_total": 10651, "k2_distinct": 6767, "k2_total": 36299, "k3_distinct": 34958, "k3_total": 102229}
