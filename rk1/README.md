@@ -1,6 +1,6 @@
 # РК 1 · Обработка пар навыков в Spark
 
-[Выполненный ноутбук](analysis.ipynb) · [Скачать скринкаст](https://raw.githubusercontent.com/mshperling/data-engineering/main/rk1/demo.mp4) · [План](plan.txt) · [Стадии](stages.json)
+[Выполненный ноутбук](analysis.ipynb) · [Скачать скринкаст](https://raw.githubusercontent.com/mshperling/data-engineering/b81857e1e0dc5b17cda6d33a2b65ae8532ecd6da/rk1/demo.mp4) · [План](plan.txt) · [Стадии](stages.json)
 
 В Jupyter показаны расчёт из ДЗ 6 и физический план. В Spark UI открыто задание 0 группы rk1-pairs. Снимок из Jobs → DAG Visualization встроен в ноутбук. [Открыть граф отдельно](dag.png).
 
@@ -20,3 +20,4 @@ docker exec -e PYTHONPATH=/opt/spark/python:/opt/spark/python/lib/py4j-0.10.9.9-
 ~~~
 
 Выполнение обновляет plan.txt и stages.json. Идентификаторы выражений и задачи чтения зависят от окружения. Сверка частот использует соседнюю папку hw03. Видеозапись и dag.png относятся к исходному запуску.
+
