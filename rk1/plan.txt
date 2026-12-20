@@ -1,0 +1,12 @@
+== Physical Plan ==
+ObjectHashAggregate(keys=[k#21, combo#22], functions=[count(1), count(net#12), percentile(net#12, 0.5, 1, 0, 0, false)])
++- Exchange hashpartitioning(k#21, combo#22, 8), ENSURE_REQUIREMENTS, [plan_id=43]
+   +- ObjectHashAggregate(keys=[k#21, combo#22], functions=[partial_count(1), partial_count(net#12), partial_percentile(net#12, 0.5, 1, 0, 0, false)])
+      +- *(2) Project [net#12, item#15.k AS k#21, item#15.combo AS combo#22]
+         +- *(2) Generate explode(pythonUDF0#31), [net#12], false, [item#15]
+            +- *(2) Project [net#12, pythonUDF0#31]
+               +- BatchEvalPython [stacks(skills#11)#13], [pythonUDF0#31]
+                  +- *(1) Project [skills#11, net#12]
+                     +- BatchScan lake.de.silver[skills#11, net#12] lake.de.silver (branch=null) [filters=, groupedBy=] RuntimeFilters: []
+
+

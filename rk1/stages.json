@@ -1,0 +1,22 @@
+[
+  {
+    "job": 0,
+    "stage": 0,
+    "parents": [],
+    "tasks": 3,
+    "name": "toArrow at /tmp/ipykernel_434/4163061781.py:2",
+    "write": 10796,
+    "read": 0
+  },
+  {
+    "job": 0,
+    "stage": 1,
+    "parents": [
+      0
+    ],
+    "tasks": 8,
+    "name": "toArrow at /tmp/ipykernel_434/4163061781.py:2",
+    "write": 0,
+    "read": 10796
+  }
+]

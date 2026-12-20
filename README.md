@@ -12,6 +12,7 @@
 | 07 · Kafka и Iceberg | [PDF](hw07/report.pdf) | [Сервисы и журналы](hw07) · [Ответы](hw07/answers.csv) |
 | 08 · Интерактивная обработка | [PDF](hw08/report.pdf) · [Jupyter](hw08/analysis.ipynb) | Разбор ответов, проверка гипотезы и экономия вызовов |
 | 09 · Обработка графовых данных | [PDF](hw09/report.pdf) · [Jupyter](hw09/analysis.ipynb) | Граф навыков и восстановление троек |
+| РК 1 · Физический план Spark | [PDF](rk1/report.pdf) · [Jupyter](rk1/analysis.ipynb) | [Скринкаст](rk1/demo.mp4) · [Граф и план](rk1) |
 
 Для работ 05 и 06 скачайте [исходный CSV](https://drive.google.com/file/d/1rLEu3N2isIBhAkK1EcSJ2482ouOPAots/view) и положите его под именем input/course.csv в папку соответствующей работы. Размер файла в экспериментах — 847 619 384 байта. Для сверки используются результаты [MapReduce](hw03/results/mapreduce).
 
